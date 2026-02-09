@@ -15,7 +15,7 @@ class Game:
 
         self.board = Board()
         self.renderer = Renderer(self.screen, self.sq_size, self.board)
-        self.input = InputHandler(self.board, self.sq_size)
+        self.input = InputHandler(self.board, self.sq_size, self.renderer)
 
     def render_moves(self):
         pass

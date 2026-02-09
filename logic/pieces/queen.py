@@ -10,8 +10,8 @@ if TYPE_CHECKING:
 
 
 class Queen(Piece):
-    def __init__(self, color: Color, pos: tuple[int, int], board: Board):
-        super().__init__(color, pos, board)
+    def __init__(self, color: Color, pos: tuple[int, int], board: Board, img: str):
+        super().__init__(color, pos, board, img)
 
     def get_valid_moves(self) -> list[tuple[int, int]]:
         return super().get_valid_moves()
